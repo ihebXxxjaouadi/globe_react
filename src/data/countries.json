@@ -1,0 +1,5 @@
+[
+  { "name": "Algeria", "flag": "🇩🇿", "code": "DZ", "dialCode": "+213" },
+  { "name": "Egypt", "flag": "🇪🇬", "code": "EG", "dialCode": "+20" },
+  { "name": "France", "flag": "🇫🇷", "code": "FR", "dialCode": "+33" }
+]
